@@ -1,0 +1,12 @@
+/bin/*
+*.exe
+!/bin/CircuitClash.exe
+*.o
+*.obj
+*.zip
+CircuitClash-progress.txt
+CircuitClash-history.csv
+.vs/
+.idea/
+*.user
+.DS_Store
