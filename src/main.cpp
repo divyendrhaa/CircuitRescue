@@ -1,7 +1,8 @@
 #include "ui.h"
 #include "history.h"
 #include <chrono>
-#include <memory>
+#include <memory> 
+
 namespace {
 cc::UI game;
 std::unique_ptr<Gdiplus::Image> plan;
